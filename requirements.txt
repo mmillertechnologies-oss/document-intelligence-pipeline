@@ -1,0 +1,44 @@
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+
+# LangChain / LangGraph / LangSmith
+langchain==0.3.7
+langchain-core==0.3.15
+langchain-openai==0.2.9
+langchain-community==0.3.7
+langgraph==0.2.45
+langsmith==0.1.143
+
+# HuggingFace
+transformers==4.46.1
+torch==2.5.0
+tokenizers==0.20.1
+
+# Document extraction
+pypdf==5.1.0
+python-docx==1.1.2
+unstructured[pdf,docx]==0.15.13
+
+# AWS
+boto3==1.35.51
+botocore==1.35.51
+
+# Vector store
+chromadb==0.5.17
+
+# Embeddings
+openai==1.52.2
+
+# Utilities
+tenacity==9.0.0
+structlog==24.4.0
+httpx==0.27.2
+
+# Dev / test
+pytest==8.3.3
+pytest-asyncio==0.24.0
+moto[s3,sqs,dynamodb]==5.0.18
